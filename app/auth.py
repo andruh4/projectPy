@@ -8,7 +8,7 @@ from app.models import User
 from app.schemas import UserCreate, UserResponse, Token
 from app.security import get_password_hash, verify_password, create_access_token
 
-from app.main import limiter
+from app.limiter import limiter
 
 router = APIRouter(prefix="/auth", tags=["Аутентификация"])
 
